@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Olá! Eu sou o Enzo
 
-<!--
-**chpimentel/chpimentel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Desenvolvimento de Software.
 
-Here are some ideas to get you started:
+Atualmente estou aprendendo desenvolvimento web e mobile, com foco em criar projetos práticos e evoluir minhas habilidades em programação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias
+
+* JavaScript
+* React Native
+* HTML5
+* CSS3
+* Git
+* GitHub
+
+## 📚 Atualmente estudando
+
+* React Native
+* Node.js
+* Git e GitHub
+* Banco de Dados
+
+* aura
+
+## 📫 Contato
+
+* GitHub: https://github.com/chpimentel
+
+---
+
+> Sempre aprendendo e desenvolvendo novos projetos.
+
